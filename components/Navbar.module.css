@@ -1,0 +1,117 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 70px;
+  padding: 0 50px;
+  background-color: #F1F5F9;
+  border-bottom: 1px solid #ddd;
+  
+}
+.left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.searchBox {
+ 
+  justify-content: space-between;
+  color:#5B5A5A;
+display: flex;
+width: 366px;
+padding: 10px;
+align-items: center;
+gap: 10px;
+border-radius: 8px;
+border: 0.3px solid #020617;
+}
+.searchBoxLeft{
+  display: flex;
+  gap: 10px; ;
+}
+
+.searchIcon {
+  display: flex;
+}
+
+.searchText {
+ color: #5B5A5A;
+font-size: 12px;
+font-style: normal;
+font-weight: 600;
+line-height: 100%;
+text-transform: lowercase;
+}
+
+.kText {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.iconButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  display: block;
+}
+.bellButton {
+  position: relative;
+}
+.badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: red;
+  color: white;
+  font-size: 10px;
+  padding: 2px 5px;
+  border-radius: 50%;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  
+}
+.profileImg{
+  width: 34px;
+height: 41px;
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.profileName {
+  font-weight: 600;
+  font-size: 14px;
+  color: #111;
+}
+
+.profileEmail {
+  font-size: 12px;
+  color: #555;
+}
+.profileArrows {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.arrowIcon {
+  display: block;
+  stroke-width: 1.667px;
+stroke: #020617;
+}
