@@ -1,0 +1,18 @@
+.iconButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 16px;
+  height: 40px;
+  border-radius: 8px;
+  background: var(--Light-theme-Primary-Text);
+  color: var(--Light-theme-Content-Bg);
+  font-family: var(--font-inter);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  cursor: pointer;
+  border: none;         
+  outline: none;
+}

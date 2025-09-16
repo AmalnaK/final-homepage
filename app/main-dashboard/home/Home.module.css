@@ -1,0 +1,359 @@
+.homeWrapper {
+  padding: var(--spacing-sm);
+  transition: margin 0.3s ease;
+}
+
+.homeWrapper.collapsed {
+  margin-left: 80px;
+}
+
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.topWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.leftContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.heading {
+  font-family: var(--font-inter);
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 70px;
+  color: var(--Light-theme-Default-Text);
+}
+
+.subheading {
+  font-family: var(--font-inter);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36px;
+  color: var(--Light-theme-Muted-Text);
+  margin-top: 8px;
+}
+
+.buttonWrapper {
+  display: flex;
+  align-items: center;
+}
+
+.statsWrapper {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.statBox {
+  background: var(--Light-theme-Sidebar-Bg);
+  border: 1px solid var(--Light-theme-Border);
+  border-radius: 12px;
+  padding: var(--spacing-sm);
+  flex: 1;
+  min-width: 200px;
+  box-shadow: var(--Light-theme-Shadow);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.contentWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.labelWrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.labelText {
+  font-family: var(--font-inter);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: var(--Light-theme-Default-Text);
+}
+
+.number {
+  font-family: var(--font-inter);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 34px;
+  color: var(--Light-theme-Default-Text);
+}
+
+.recentActivityWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+}
+
+.activityHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.activityHeading {
+  font-family: var(--font-inter);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36px;
+  color: var(--Light-theme-Default-Text);
+}
+
+.viewAll {
+  font-family: var(--font-inter);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: var(--Light-theme-Default-Text);
+  text-decoration: none;
+}
+
+.activityList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: var(--spacing-sm);
+  border-radius: 12px;
+  border: 1px solid var(--Light-theme-Border);
+  background: #F1F5F9;
+  box-shadow: var(--Light-theme-Shadow);
+}
+
+.activityItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--Light-theme-Border);
+}
+
+.activityItem:last-child {
+  border-bottom: none;
+}
+
+.activityText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.usecaseName {
+  font-family: var(--font-inter);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  color: var(--Light-theme-Default-Text);
+}
+
+.status {
+  font-family: var(--font-inter);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: var(--Light-theme-Muted-Text);
+}
+
+.intakeButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-xs);
+  height: 40px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: var(--Light-theme-Affirmative-Text);
+  color: var(--Light-theme-Content-Bg);
+  font-family: var(--font-inter);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.intakeButton:hover {
+  background: #26A36C;
+}
+
+.intakeButton:active {
+  background: #1E8C57;
+}
+
+.dataTableWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+  align-self: stretch;
+  border-radius: 8px;
+  color: var(--Light-theme-Default-Text);
+  font-family: var(--font-roboto);
+  margin-top: 32px;
+}
+
+.dropdownButtonsWrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-bottom: var(--spacing-sm);
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.tableCard {
+  display: block;
+  border-radius: 8px;
+  border-color: white;
+  background: #F1F5F9;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  width: 100%;
+}
+
+.dataTable {
+  width: 100%;
+  background: transparent;
+}
+
+.dataTable th,
+.dataTable td {
+  padding: 12px;
+  font-family: var(--font-roboto);
+  font-size: 14px;
+  color: var(--Light-theme-Default-Text);
+  text-align: left;
+  vertical-align: middle;
+  background: white;
+}
+
+.dataTable thead th {
+  background: var(--Light-theme-Sidebar-Bg);
+}
+
+.dataTable thead tr:first-child th:first-child {
+  border-top-left-radius: 8px;
+}
+
+.dataTable thead tr:first-child th:last-child {
+  border-top-right-radius: 8px;
+}
+
+.dataTable tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 8px;
+}
+
+.dataTable tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 8px;
+}
+
+.checkboxHeader,
+.checkboxCell {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  text-align: center;
+}
+
+.checkboxCell {
+  background: var(--Light-theme-Content-Bg);
+}
+
+.checkboxContent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-xs);
+  height: 100%;
+}
+
+.checkboxInput {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.actionIcons {
+  justify-content: center;
+  align-items: center;
+  gap: 7.977px;
+  flex: 1 0 0;
+  align-self: stretch;
+  vertical-align: middle;
+  margin-left: 11.97px;
+}
+
+.actionIcons img {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.headerCell {
+  height: 44px;
+  padding: 0 12px;
+  background: var(--Light-theme-Sidebar-Bg);
+}
+
+.headerTextWrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  flex: 1 0 0;
+}
+
+.headerText {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  flex: 1 0 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--Light-theme-Default-Text);
+  font-family: var(--font-inter);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+@media (max-width: 1024px) {
+  .dataTable {
+    min-width: 800px;
+  }
+}
+
+@media (max-width: 768px) {
+  .statsWrapper {
+    flex-direction: column;
+  }
+
+  .topWrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+  }
+
+  .dropdownButtonsWrapper {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
